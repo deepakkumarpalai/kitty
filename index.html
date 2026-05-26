@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>❤️/title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="cinema-overlay"></div>
+  <div id="ambient-glow"></div>
+  <div id="fog-layer"></div>
+  <div id="light-beams"></div>
+
+  <div id="particle-stage">
+    <div id="hearts-3d"></div>
+    <div id="crystals-3d"></div>
+    <div id="petals-3d"></div>
+    <div id="sparkles"></div>
+    <div id="butterflies"></div>
+    <div id="emoji-rain"></div>
+  </div>
+
+  <header class="hero scene">
+    <div class="hero-content glass">
+      <div class="top-badge">A Dream Written In Stars</div>
+      <h1 class="glow-title">Kitty ❤️ Deepak</h1>
+      <p id="typing-line" class="typing"></p>
+      <div id="intro-lines" class="intro-lines"></div>
+      <div class="music-wrap">
+        <button id="music-toggle" class="btn btn-glow" aria-label="Toggle music">Play Music ♪</button>
+      </div>
+    </div>
+    <div id="bouquet" aria-hidden="true"></div>
+  </header>
+
+  <main id="journey">
+    <section class="card scene glass" data-anim="left">
+      <h2>Our Little Universe</h2>
+      <p>Every smile of yours lights my sky brighter than a thousand stars.</p>
+      <p>You turned my ordinary moments into poetry and wonder.</p>
+    </section>
+
+    <section class="card scene glass" data-anim="right">
+      <h2>Heartbeat of Us</h2>
+      <div class="heartbeat-wrap">
+        <div class="heart-pulse"></div>
+        <div class="heart-wave"></div>
+      </div>
+      <p>My heart keeps your name in every beat: Kitty...</p>
+    </section>
+
+    <section class="card scene glass" data-anim="up">
+      <h2>Ring of Forever</h2>
+      <div class="ring-3d">
+        <div class="ring-core"></div>
+        <div class="diamond"></div>
+      </div>
+      <p>A promise that glows beyond time, beyond distance, beyond fear.</p>
+    </section>
+
+    <section class="card scene glass" data-anim="left">
+      <h2>Cute Reactions</h2>
+      <div class="emoji-line">🥰 ❤️ 💖 🌹 ✨ 💍 🫶</div>
+      <p>Your laugh is my favorite melody, your eyes my forever home.</p>
+    </section>
+  </main>
+
+  <section id="couple-scene" class="scene">
+    <div class="scene-title glass">A Moment Before Forever</div>
+    <div class="stage-3d">
+      <div class="moon-glow"></div>
+      <div class="floor-grid"></div>
+
+      <div id="boy-character" class="character boy">
+        <div class="head"></div>
+        <div class="body"></div>
+        <div class="arm arm-left"></div>
+        <div class="arm arm-right"></div>
+        <div class="leg leg-left"></div>
+        <div class="leg leg-right"></div>
+      </div>
+
+      <div id="girl-character" class="character girl">
+        <div class="head"></div>
+        <div class="body"></div>
+        <div class="arm arm-left"></div>
+        <div class="arm arm-right"></div>
+        <div class="leg leg-left"></div>
+        <div class="leg leg-right"></div>
+      </div>
+
+      <div id="proposal-ring" class="proposal-ring"></div>
+      <div id="scene-heartburst" class="scene-heartburst"></div>
+    </div>
+    <p id="scene-caption" class="scene-caption">Deepak is walking toward Kitty...</p>
+  </section>
+
+  <section id="proposal-final" class="scene">
+    <div class="rose-stage">
+      <div id="rose-3d">
+        <span class="petal p1"></span>
+        <span class="petal p2"></span>
+        <span class="petal p3"></span>
+        <span class="petal p4"></span>
+        <span class="petal p5"></span>
+        <span class="petal p6"></span>
+        <span class="stem"></span>
+      </div>
+    </div>
+
+    <h2 id="proposal-text" class="proposal-text">Kitty... Will You Marry Me? 💍❤️</h2>
+    <p id="proposal-subtext" class="proposal-subtext"></p>
+
+    <div class="action-buttons">
+      <button id="yes-btn" class="btn btn-yes">Yes 💖</button>
+      <button id="no-btn" class="btn btn-no">No 😅</button>
+    </div>
+    <p id="no-message" class="no-message"></p>
+  </section>
+
+  <section id="celebration" class="hidden">
+    <canvas id="fireworks-canvas"></canvas>
+    <canvas id="confetti-canvas"></canvas>
+    <div class="celebration-content">
+      <h2 class="yes-text">Yay! Kitty Said YES! 💍❤️</h2>
+      <p class="forever-text">Forever Starts Now...</p>
+      <p class="names">Deepak ❤️ Kitty</p>
+      <div class="silhouette" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
